@@ -1,0 +1,35 @@
+# ============================================================
+# Git 文件处理规则
+# 作用：让 Windows 和 macOS 的队友拉下来的文件不会"莫名其妙全变红"
+# （Windows 换行符是 CRLF，mac 是 LF，不统一的话每个文件都会被判定为已修改）
+# ============================================================
+
+# 所有文本文件默认交给 Git 自动判断，并统一用 LF 换行存储
+* text=auto eol=lf
+
+# ---------- Godot 源码与配置：纯文本，必须统一换行符 ----------
+*.gd       text eol=lf
+*.tscn     text eol=lf
+*.tres     text eol=lf
+*.godot    text eol=lf
+*.cfg      text eol=lf
+*.import   text eol=lf
+*.gdshader text eol=lf
+*.json     text eol=lf
+*.md       text eol=lf
+
+# ---------- 二进制素材：禁止 Git 做换行转换和文本合并 ----------
+# 否则贴图会被"改坏"（变成打不开的破图），这是新手最容易踩的坑。
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.webp     binary
+*.svg      binary
+*.glb      binary
+*.gltf     binary
+*.wav      binary
+*.ogg      binary
+*.mp3      binary
+*.ttf      binary
+*.otf      binary
+*.exe      binary

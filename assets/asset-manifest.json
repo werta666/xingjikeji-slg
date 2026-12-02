@@ -1,0 +1,123 @@
+{
+  "project": "Frontier of Evolution (MVP)",
+  "engine": "Godot 4.7",
+  "art_2d": [
+    {
+      "file": "assets/art/bg_title.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/civ_tech.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/civ_swarm.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/civ_techzerg.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/crisis_spores.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/crisis_blizzard.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/card_furnace.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/card_hive.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/card_exo_cannon.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    },
+    {
+      "file": "assets/art/card_acid_blade.png",
+      "source": "ai-generated",
+      "license": "project-owned"
+    }
+  ],
+  "models_3d": [
+    {
+      "file": "assets/models/bldg_ark_hub.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/bldg_bio_hive.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/bldg_coal_furnace.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/bldg_enemy_citadel.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/bldg_hybrid_furnace.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/bldg_trade_depot.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/hex_coal.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/hex_grass.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/hex_mountain.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/hex_swamp.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/unit_mech.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/unit_swarm.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "assets/models/unit_techzerg.glb",
+      "source": "procedural-sculpted-glb",
+      "license": "CC0-1.0"
+    }
+  ]
+}

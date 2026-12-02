@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/pixel_world.gd" id="1_lhxne"]
+
+[node name="root" type="Node2D" unique_id=398213235]
+script = ExtResource("1_lhxne")
